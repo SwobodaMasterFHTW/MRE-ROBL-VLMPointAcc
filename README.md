@@ -32,12 +32,15 @@ Deadline: 29.1.26
 
 # Useful Tools
 Check current transformer version:
+
 `python3 -c "import transformers; print(transformers.__version__)"`
 
 Change transformer version:
+
 `python3 -m pip install transformers==x.xx.x`
 
 Set huggingface home directory:
+
 `HF_HOME="$HOME/.cache/huggingface"`
 
 # Prerquisites and Installation
@@ -92,7 +95,9 @@ therefore the normalized output needs to be forced via the prompt.
 # Start pointing task
 
 Start the python scripts via:
+
 `python3 src/molmo2.py`
+
 `python3 src/qwen3-vl.py`
 
 Important: Make sure that the required transformers version is active before starting scripts.
@@ -103,6 +108,7 @@ Adjust target picture etc. directly in the script.
 # Start Evaluation
 
 Start the evaluation script via:
+
 `python3 src/evaluation.py -name {string} -x {int} -y {int}`
 
 This call requires three arguments:
@@ -112,3 +118,21 @@ This call requires three arguments:
 
 Important: the reference/ground truth image, including the target pixel-coordinates need to be set manually!
 The src/groundtruth.py script can be used to generate these target coordinates.
+
+# Meeting 11.12.26
+
+## Links:
+
+* https://huggingface.co/datasets/sapien-sim/PartNetMobility
+* https://www.fbxiang.com/portfolio/sapien
+
+## Workflow:
+
+* Literature research
+
+* Pick scenes/images/interaction scenarios from simulation environment
+* Evaluate in-mask-accuracy
+* Evaluate pixel accuracy compared to simulation "ground truth"
+    * Vary perspective, seed, prompt, ...
+* Real-world images
+* Compare results

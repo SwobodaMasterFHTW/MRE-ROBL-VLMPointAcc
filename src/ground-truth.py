@@ -1,5 +1,5 @@
 # Simple OpenCV script to generate ground truth pixel coordinates 
-# Based on cv2.select ROI method
+# Based on cv2.selectROI method
 
 import cv2
 
@@ -11,7 +11,7 @@ height, width = image.shape[:2]
 
 # Use OpenCV selectROI method to select the button
 x, y, w, h = cv2.selectROI(
-    "Select green button",
+    "Select",
     image,
     showCrosshair=True,
     fromCenter=False
